@@ -1,7 +1,7 @@
 {
-  "versao": "3.3",
-  "versionCode": 12,
+  "versao": "3.4",
+  "versionCode": 13,
   "apk": "https://raw.githubusercontent.com/Gabryelpinho/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Histórico de Placas com fotos e WhatsApp"
+  "novidades": "Teste grátis de 15 dias e ativação"
 }
