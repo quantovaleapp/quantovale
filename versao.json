@@ -1,7 +1,7 @@
 {
-  "versao": "3.6",
-  "versionCode": 15,
+  "versao": "3.7",
+  "versionCode": 16,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Nova aba Frota: quantos carros iguais existem no Brasil (Senatran)"
+  "novidades": "Planos novos a partir de R$ 6,99/mês, assinatura automática no cartão, suporte no WhatsApp e aba Conta com sua assinatura"
 }
