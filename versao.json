@@ -1,7 +1,7 @@
 {
-  "versao": "3.7.1",
-  "versionCode": 17,
+  "versao": "3.8",
+  "versionCode": 18,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Busca manual agora com moto e caminhão"
+  "novidades": "Conta com login por e-mail e histórico sincronizado"
 }
