@@ -1,7 +1,7 @@
 {
-  "versao": "3.8",
-  "versionCode": 18,
+  "versao": "3.8.1",
+  "versionCode": 19,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Conta com login por e-mail e histórico sincronizado"
+  "novidades": "Melhorias de desempenho e estabilidade"
 }
