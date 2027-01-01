@@ -1,7 +1,7 @@
 {
-  "versao": "3.9.2",
-  "versionCode": 22,
+  "versao": "3.9.3",
+  "versionCode": 23,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Frota nacional: agora você escolhe o seu estado na aba Frota e o app mostra Brasil + estado escolhido (Senatran/RENAVAM). A escolha fica salva pras próximas consultas."
+  "novidades": "Nova seção Dados do veículo na consulta por placa: placa e placa convertida (cinza/Mercosul), marca, modelo, anos, cor, combustível, motor, cilindradas, município/UF e código FIPE — com botão pra copiar cada linha. A mesma seção já está na versão web."
 }
