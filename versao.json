@@ -1,7 +1,7 @@
 {
-  "versao": "3.8.1",
-  "versionCode": 19,
+  "versao": "3.9",
+  "versionCode": 20,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Melhorias de desempenho e estabilidade"
+  "novidades": "Novo teto sugerido inteligente: informe o km do carro e o QuantoVale sugere a margem pela faixa de preço, frota, mercado e km/ano — com a conta aberta na tela. Você continua podendo ajustar no controle."
 }
