@@ -1,7 +1,7 @@
 {
-  "versao": "3.9",
-  "versionCode": 20,
+  "versao": "3.9.1",
+  "versionCode": 21,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Novo teto sugerido inteligente: informe o km do carro e o QuantoVale sugere a margem pela faixa de preço, frota, mercado e km/ano — com a conta aberta na tela. Você continua podendo ajustar no controle."
+  "novidades": "Teto sugerido recalibrado pelo uso: carro que roda muito por ano desvaloriza mais na sugestão de margem, e pouco rodado continua valorizando. Informe o km e confira a conta aberta na tela."
 }
