@@ -1,7 +1,7 @@
 {
-  "versao": "3.9.4",
-  "versionCode": 24,
+  "versao": "3.9.5",
+  "versionCode": 25,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Correção da tabela FIPE: na virada do mês, se a consulta por placa ainda trouxer a referência do mês anterior, o app confere a tabela atual e mostra o valor e a referência do mês certo (só troca quando o código FIPE bate exatamente). A mesma correção já está na versão web."
+  "novidades": "Dados do veículo agora vem recolhido: a seção abre fechada, ocupando só o cabeçalho, e você toca pra expandir quando quiser ver placa, cor, motor e os demais dados com copiar por linha. Cada consulta nova volta fechada. A mesma mudança já está na versão web."
 }
