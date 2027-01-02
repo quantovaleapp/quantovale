@@ -1,7 +1,7 @@
 {
-  "versao": "3.9.3",
-  "versionCode": 23,
+  "versao": "3.9.4",
+  "versionCode": 24,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Nova seção Dados do veículo na consulta por placa: placa e placa convertida (cinza/Mercosul), marca, modelo, anos, cor, combustível, motor, cilindradas, município/UF e código FIPE — com botão pra copiar cada linha. A mesma seção já está na versão web."
+  "novidades": "Correção da tabela FIPE: na virada do mês, se a consulta por placa ainda trouxer a referência do mês anterior, o app confere a tabela atual e mostra o valor e a referência do mês certo (só troca quando o código FIPE bate exatamente). A mesma correção já está na versão web."
 }
