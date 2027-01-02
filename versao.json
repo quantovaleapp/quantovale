@@ -1,7 +1,7 @@
 {
-  "versao": "3.9.5",
-  "versionCode": 25,
+  "versao": "3.9.6",
+  "versionCode": 26,
   "apk": "https://raw.githubusercontent.com/quantovaleapp/quantovale/main/quantovale.apk",
   "obrigatoria": false,
-  "novidades": "Dados do veículo agora vem recolhido: a seção abre fechada, ocupando só o cabeçalho, e você toca pra expandir quando quiser ver placa, cor, motor e os demais dados com copiar por linha. Cada consulta nova volta fechada. A mesma mudança já está na versão web."
+  "novidades": "Teste grátis de 15 dias agora é automático: abriu o app, liberou — sem precisar chamar no WhatsApp. Um teste por aparelho e por e-mail; reinstalar não renova."
 }
